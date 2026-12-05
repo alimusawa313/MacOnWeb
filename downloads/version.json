@@ -1,5 +1,5 @@
 {
-  "version": "1.12.2",
+  "version": "1.12.3",
   "url": "https://macon.id/downloads/MacOn.dmg",
-  "notes": "Holding both Shift keys (or both Command, Option or Control keys) and letting go of one no longer drops it from the next key you press."
+  "notes": "Approving or declining Claude Code from your phone now always reaches it, and you can answer its multiple-choice questions, approve its plans, or tell it what to do instead from your phone too."
 }
